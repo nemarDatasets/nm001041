@@ -1,0 +1,24 @@
+{
+  "Name": "Coupling of Prefrontal Brain Activity and Respiratory Sinus Arrhythmia in Infants and Adults",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "EthicsApprovals": [
+    "Ethics approval was granted by the ethics committee of the University of Vienna (00352). (pmc_html:PMC8703057 (Stage 1 RR doi:10.1016/j.dcn.2021.101047 explicitly linking https://osf.io/sr6hf; Stage 2 doi:10.1016/j.dcn.2022.101184 PMC9730144))"
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/sr6hf/",
+    "https://doi.org/10.1016/j.dcn.2022.101184,10.1016/j.dcn.2021.101047"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/sr6hf/",
+      "DOI": "doi:10.17605/osf.io/sr6hf"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
