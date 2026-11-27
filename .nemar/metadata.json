@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/sr6hf",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.dcn.2022.101184,10.1016/j.dcn.2021.101047",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001041",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001041",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.dcn.2022.101184",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.dcn.2021.101047",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Coupling of Prefrontal Brain Activity and Respiratory Sinus Arrhythmia in Infants and Adults",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "80.62 MB (201 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset on the coupling between prefrontal brain activity and respiratory sinus arrhythmia (RSA) in infants and adults. The data are sourced from the OSF project https://osf.io/sr6hf/ and are described in an associated journal article (Nguyen et al., 2022, Developmental Cognitive Neuroscience) and its Stage 1 registered report (Developmental Cognitive Neuroscience, 2021). The dataset includes fNIRS recordings in SNIRF format with accompanying BIDS metadata, and supports analysis of brain-heart coupling across infants and adults. Ethics approval was granted by the ethics committee of the University of Vienna.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "Respiratory Sinus Arrhythmia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065809"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "heart rate variability"
+    },
+    {
+      "term": "infants"
+    },
+    {
+      "term": "adults"
+    },
+    {
+      "term": "brain-heart coupling"
+    }
+  ],
+  "source_hash": "c4c4e50cf6531bccea922f5732c37b63173e2ea8e139ff587faa0fcf06575fd3"
+}
