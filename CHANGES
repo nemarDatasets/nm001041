@@ -1,3 +1,8 @@
+1.0.2 2026-11-28
+  - SNIRF files: probe/wavelengths set to the placeholder [0, 0] (the source states no wavelengths) so that readers which require the field can open the files.
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - SNIRF files: converter-written dataUnit removed (the source states no unit).
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.1 2026-11-28
   - participants.tsv role column corrected: version 1.0.0 called data_trial.sub1 'mother' and data_trial.sub2 'infant'; the release's own scripts read sub1 as the infant and sub2 as the mother. Subject labels are unchanged for now, so labels ending in 'm' are infants and labels ending in 'i' are mothers; column source_struct and participants.json added.
   - DatasetType set to derivative: the release holds preprocessed HbO/HbR; upstream processing quoted in GeneratedBy and README.
