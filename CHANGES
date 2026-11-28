@@ -1,3 +1,6 @@
+1.0.3 2026-11-28
+  - Subjects relabelled so the label states the role: sub-d<dyad>m -> sub-d<dyad>infant, sub-d<dyad>i -> sub-d<dyad>mother (116 participants, 200 recordings); files renamed, signal files unchanged; old labels kept in participants.tsv (label_before_1.0.3).
+
 1.0.2 2026-11-28
   - SNIRF files: probe/wavelengths set to the placeholder [0, 0] (the source states no wavelengths) so that readers which require the field can open the files.
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.

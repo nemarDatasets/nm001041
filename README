@@ -16,7 +16,7 @@ NEMAR BIDS-NIRS copy of a public data release (OSF project sr6hf), converted to 
 ## Contents of this copy
 
 - 200 recordings from 116 participants: task `distalwatching` (106 recordings, release folder fNIRS_DW) and task `freeplay` (94 recordings, release folder fNIRS_FP). Each recording is the single segment stored in RNB_d<dyad>_02b_trial_002.mat (FieldTrip structure data_trial), about 90 s at 7.8125 Hz. The task labels are derived from the release folder names (DW, FP) and the paper's condition names.
-- IMPORTANT, subject labels: the last letter of the subject label is NOT the role. Labels ending in 'm' (sub-d<dyad>m) hold data_trial.sub1, which the release's own scripts read as the INFANT (fNIRS_DW/process_out_infant.m); labels ending in 'i' hold data_trial.sub2, the MOTHER (process_out_mother.m). The converter assigned the letters the wrong way round. Use the `role` column of participants.tsv, which is correct. The files have not been renamed yet.
+- Subject labels state the role: sub-d<dyad>infant holds data_trial.sub1, which the release's own scripts read as the infant (fNIRS_DW/process_out_infant.m); sub-d<dyad>mother holds data_trial.sub2, the mother (process_out_mother.m). Up to version 1.0.2 the labels were sub-d<dyad>m (infant) and sub-d<dyad>i (mother); column label_before_1.0.3 of participants.tsv gives the old label.
 - Overlap with another NEMAR dataset: 51 of the 53 files in the release folder fNIRS_FP are byte-identical (same MD5) to files of the OSF project fx4ud ("Your turn, my turn", NEMAR nm001019, same study cohort), and 4 fNIRS_DW files are identical to fx4ud files.
 - Not included: the RSA/ECG inter-beat-interval tables, analysis outputs and scripts of the OSF project.
 
@@ -48,3 +48,6 @@ NEMAR BIDS-NIRS copy of a public data release (OSF project sr6hf), converted to 
 - Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
 - No `dataUnit` is stored: the source does not state the unit of the concentration values. A reader that assumes a default unit (MNE-Python assumes mol/l) applies its own assumption.
 - All 200 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Relabelling (version 1.0.3, 2026-11-28)
+- Subjects were relabelled so that the label states the role (sub-d<dyad>infant, sub-d<dyad>mother). Files were renamed only; signal files are unchanged. The SubjectID tag inside each SNIRF file still holds the old label and should be ignored.
