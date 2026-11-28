@@ -1,117 +1,117 @@
-participant_id	dyad_id	role
-sub-d01m	d01	mother
-sub-d02i	d02	infant
-sub-d02m	d02	mother
-sub-d03i	d03	infant
-sub-d03m	d03	mother
-sub-d07i	d07	infant
-sub-d07m	d07	mother
-sub-d08i	d08	infant
-sub-d08m	d08	mother
-sub-d09i	d09	infant
-sub-d09m	d09	mother
-sub-d10i	d10	infant
-sub-d10m	d10	mother
-sub-d11i	d11	infant
-sub-d11m	d11	mother
-sub-d12i	d12	infant
-sub-d12m	d12	mother
-sub-d14i	d14	infant
-sub-d14m	d14	mother
-sub-d15i	d15	infant
-sub-d15m	d15	mother
-sub-d16i	d16	infant
-sub-d16m	d16	mother
-sub-d17i	d17	infant
-sub-d17m	d17	mother
-sub-d18i	d18	infant
-sub-d18m	d18	mother
-sub-d19i	d19	infant
-sub-d19m	d19	mother
-sub-d21i	d21	infant
-sub-d21m	d21	mother
-sub-d22i	d22	infant
-sub-d22m	d22	mother
-sub-d23i	d23	infant
-sub-d23m	d23	mother
-sub-d24i	d24	infant
-sub-d24m	d24	mother
-sub-d28i	d28	infant
-sub-d28m	d28	mother
-sub-d29i	d29	infant
-sub-d29m	d29	mother
-sub-d30i	d30	infant
-sub-d30m	d30	mother
-sub-d32i	d32	infant
-sub-d32m	d32	mother
-sub-d33i	d33	infant
-sub-d33m	d33	mother
-sub-d34i	d34	infant
-sub-d34m	d34	mother
-sub-d35i	d35	infant
-sub-d35m	d35	mother
-sub-d36i	d36	infant
-sub-d36m	d36	mother
-sub-d37m	d37	mother
-sub-d38i	d38	infant
-sub-d38m	d38	mother
-sub-d39i	d39	infant
-sub-d39m	d39	mother
-sub-d40i	d40	infant
-sub-d40m	d40	mother
-sub-d41i	d41	infant
-sub-d41m	d41	mother
-sub-d43i	d43	infant
-sub-d43m	d43	mother
-sub-d44i	d44	infant
-sub-d44m	d44	mother
-sub-d46i	d46	infant
-sub-d46m	d46	mother
-sub-d47i	d47	infant
-sub-d47m	d47	mother
-sub-d49i	d49	infant
-sub-d49m	d49	mother
-sub-d53i	d53	infant
-sub-d53m	d53	mother
-sub-d54m	d54	mother
-sub-d55i	d55	infant
-sub-d55m	d55	mother
-sub-d57i	d57	infant
-sub-d57m	d57	mother
-sub-d58i	d58	infant
-sub-d58m	d58	mother
-sub-d59i	d59	infant
-sub-d59m	d59	mother
-sub-d60i	d60	infant
-sub-d60m	d60	mother
-sub-d61i	d61	infant
-sub-d61m	d61	mother
-sub-d62i	d62	infant
-sub-d62m	d62	mother
-sub-d63i	d63	infant
-sub-d63m	d63	mother
-sub-d64i	d64	infant
-sub-d64m	d64	mother
-sub-d65m	d65	mother
-sub-d66i	d66	infant
-sub-d66m	d66	mother
-sub-d67m	d67	mother
-sub-d68m	d68	mother
-sub-d69i	d69	infant
-sub-d69m	d69	mother
-sub-d70i	d70	infant
-sub-d70m	d70	mother
-sub-d71i	d71	infant
-sub-d71m	d71	mother
-sub-d72i	d72	infant
-sub-d72m	d72	mother
-sub-d73i	d73	infant
-sub-d73m	d73	mother
-sub-d74i	d74	infant
-sub-d74m	d74	mother
-sub-d77i	d77	infant
-sub-d77m	d77	mother
-sub-d78i	d78	infant
-sub-d78m	d78	mother
-sub-d81i	d81	infant
-sub-d81m	d81	mother
+participant_id	dyad_id	role	source_struct
+sub-d01m	d01	infant	sub1
+sub-d02i	d02	mother	sub2
+sub-d02m	d02	infant	sub1
+sub-d03i	d03	mother	sub2
+sub-d03m	d03	infant	sub1
+sub-d07i	d07	mother	sub2
+sub-d07m	d07	infant	sub1
+sub-d08i	d08	mother	sub2
+sub-d08m	d08	infant	sub1
+sub-d09i	d09	mother	sub2
+sub-d09m	d09	infant	sub1
+sub-d10i	d10	mother	sub2
+sub-d10m	d10	infant	sub1
+sub-d11i	d11	mother	sub2
+sub-d11m	d11	infant	sub1
+sub-d12i	d12	mother	sub2
+sub-d12m	d12	infant	sub1
+sub-d14i	d14	mother	sub2
+sub-d14m	d14	infant	sub1
+sub-d15i	d15	mother	sub2
+sub-d15m	d15	infant	sub1
+sub-d16i	d16	mother	sub2
+sub-d16m	d16	infant	sub1
+sub-d17i	d17	mother	sub2
+sub-d17m	d17	infant	sub1
+sub-d18i	d18	mother	sub2
+sub-d18m	d18	infant	sub1
+sub-d19i	d19	mother	sub2
+sub-d19m	d19	infant	sub1
+sub-d21i	d21	mother	sub2
+sub-d21m	d21	infant	sub1
+sub-d22i	d22	mother	sub2
+sub-d22m	d22	infant	sub1
+sub-d23i	d23	mother	sub2
+sub-d23m	d23	infant	sub1
+sub-d24i	d24	mother	sub2
+sub-d24m	d24	infant	sub1
+sub-d28i	d28	mother	sub2
+sub-d28m	d28	infant	sub1
+sub-d29i	d29	mother	sub2
+sub-d29m	d29	infant	sub1
+sub-d30i	d30	mother	sub2
+sub-d30m	d30	infant	sub1
+sub-d32i	d32	mother	sub2
+sub-d32m	d32	infant	sub1
+sub-d33i	d33	mother	sub2
+sub-d33m	d33	infant	sub1
+sub-d34i	d34	mother	sub2
+sub-d34m	d34	infant	sub1
+sub-d35i	d35	mother	sub2
+sub-d35m	d35	infant	sub1
+sub-d36i	d36	mother	sub2
+sub-d36m	d36	infant	sub1
+sub-d37m	d37	infant	sub1
+sub-d38i	d38	mother	sub2
+sub-d38m	d38	infant	sub1
+sub-d39i	d39	mother	sub2
+sub-d39m	d39	infant	sub1
+sub-d40i	d40	mother	sub2
+sub-d40m	d40	infant	sub1
+sub-d41i	d41	mother	sub2
+sub-d41m	d41	infant	sub1
+sub-d43i	d43	mother	sub2
+sub-d43m	d43	infant	sub1
+sub-d44i	d44	mother	sub2
+sub-d44m	d44	infant	sub1
+sub-d46i	d46	mother	sub2
+sub-d46m	d46	infant	sub1
+sub-d47i	d47	mother	sub2
+sub-d47m	d47	infant	sub1
+sub-d49i	d49	mother	sub2
+sub-d49m	d49	infant	sub1
+sub-d53i	d53	mother	sub2
+sub-d53m	d53	infant	sub1
+sub-d54m	d54	infant	sub1
+sub-d55i	d55	mother	sub2
+sub-d55m	d55	infant	sub1
+sub-d57i	d57	mother	sub2
+sub-d57m	d57	infant	sub1
+sub-d58i	d58	mother	sub2
+sub-d58m	d58	infant	sub1
+sub-d59i	d59	mother	sub2
+sub-d59m	d59	infant	sub1
+sub-d60i	d60	mother	sub2
+sub-d60m	d60	infant	sub1
+sub-d61i	d61	mother	sub2
+sub-d61m	d61	infant	sub1
+sub-d62i	d62	mother	sub2
+sub-d62m	d62	infant	sub1
+sub-d63i	d63	mother	sub2
+sub-d63m	d63	infant	sub1
+sub-d64i	d64	mother	sub2
+sub-d64m	d64	infant	sub1
+sub-d65m	d65	infant	sub1
+sub-d66i	d66	mother	sub2
+sub-d66m	d66	infant	sub1
+sub-d67m	d67	infant	sub1
+sub-d68m	d68	infant	sub1
+sub-d69i	d69	mother	sub2
+sub-d69m	d69	infant	sub1
+sub-d70i	d70	mother	sub2
+sub-d70m	d70	infant	sub1
+sub-d71i	d71	mother	sub2
+sub-d71m	d71	infant	sub1
+sub-d72i	d72	mother	sub2
+sub-d72m	d72	infant	sub1
+sub-d73i	d73	mother	sub2
+sub-d73m	d73	infant	sub1
+sub-d74i	d74	mother	sub2
+sub-d74m	d74	infant	sub1
+sub-d77i	d77	mother	sub2
+sub-d77m	d77	infant	sub1
+sub-d78i	d78	mother	sub2
+sub-d78m	d78	infant	sub1
+sub-d81i	d81	mother	sub2
+sub-d81m	d81	infant	sub1

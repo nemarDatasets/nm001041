@@ -1,2 +1,7 @@
+1.0.1 2026-11-28
+  - participants.tsv role column corrected: version 1.0.0 called data_trial.sub1 'mother' and data_trial.sub2 'infant'; the release's own scripts read sub1 as the infant and sub2 as the mother. Subject labels are unchanged for now, so labels ending in 'm' are infants and labels ending in 'i' are mothers; column source_struct and participants.json added.
+  - DatasetType set to derivative: the release holds preprocessed HbO/HbR; upstream processing quoted in GeneratedBy and README.
+  - channels.tsv units changed from mM to n/a (the release states no unit; the paper says uMol).
+  - Overlap with nm001019 (same cohort, shared source files) documented; README rewritten from the source.
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).

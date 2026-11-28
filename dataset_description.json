@@ -1,7 +1,7 @@
 {
   "Name": "Coupling of Prefrontal Brain Activity and Respiratory Sinus Arrhythmia in Infants and Adults",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
@@ -11,7 +11,7 @@
     "Drew Abney"
   ],
   "EthicsApprovals": [
-    "Ethics approval was granted by the ethics committee of the University of Vienna (00352). (pmc_html:PMC8703057 (Stage 1 RR doi:10.1016/j.dcn.2021.101047 explicitly linking https://osf.io/sr6hf; Stage 2 doi:10.1016/j.dcn.2022.101184 PMC9730144))"
+    "Ethics approval was granted by the ethics committee of the University of Vienna (00352). (Stage 1 registered report, doi:10.1016/j.dcn.2021.101047, Ethics approval statement; Europe PMC PMC8703057. The Stage 1 report links the OSF project https://osf.io/sr6hf.)"
   ],
   "ReferencesAndLinks": [
     "https://osf.io/sr6hf/",
@@ -24,5 +24,15 @@
       "DOI": "doi:10.17605/osf.io/sr6hf"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the OSF release (doi:10.17605/OSF.IO/SR6HF) and the associated papers (doi:10.1016/j.dcn.2022.101184; Stage 1 registered report doi:10.1016/j.dcn.2021.101047).",
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Preprocessed HbO/HbR as released by the depositors (the paper's data statement: 'Preprocessed fNIRS and RSA data, data processing and analysis scripts are made available on OSF: https://osf.io/sr6hf/'); this copy converts the released preprocessed files, not a raw recording. Processing quoted from the paper (doi:10.1016/j.dcn.2022.101184, section 2.6.1): \"fNIRS measurements were processed using MATLAB-based functions derived from Homer 2. Raw data were automatically pruned using the enprunechannels function (dRange = [0.03 2.5]; SNRThresh = 10) and subsequently converted into optical density. Next, optical density data were motion-corrected with a wavelet-based algorithm with an interquartile range of 1.5. Motion-corrected time series were further visually inspected during a quality check procedure. We checked frequency-time plots of time-series for integrity, a clearly visible heart band, and visually observable motion artifacts resulting in the removal of 22.87% of channels of infants and caregivers. Then slow drifts and physiological noise were removed from the signals using a band-pass second-order Butterworth filter with cutoffs of 0.01 and 0.5 Hz and a slope of 12 dB per octave. The filtered data were converted to HbO and HbR values (uMol) based on the modified Beer-Lambert Law.\""
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS converter",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
+    }
+  ]
 }

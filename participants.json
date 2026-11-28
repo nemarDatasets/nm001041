@@ -1,0 +1,15 @@
+{
+  "dyad_id": {
+    "Description": "Dyad number from the release file name RNB_d<dyad>_02b_trial_002.mat."
+  },
+  "role": {
+    "Description": "Member of the mother-infant dyad, taken from the release's own analysis scripts (fNIRS_DW/process_out_infant.m reads data_trial.sub1, process_out_mother.m reads data_trial.sub2). NOTE: the last letter of the subject label does NOT give the role; labels ending in 'm' hold data_trial.sub1 (infant) and labels ending in 'i' hold data_trial.sub2 (mother).",
+    "Levels": {
+      "infant": "infant (data_trial.sub1)",
+      "mother": "mother (data_trial.sub2)"
+    }
+  },
+  "source_struct": {
+    "Description": "Field of the FieldTrip structure data_trial in the release file that holds this participant."
+  }
+}
