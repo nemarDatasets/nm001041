@@ -5,14 +5,18 @@
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
-    "Original Dataset Authors (see SourceDatasets)"
+    "Trinh Nguyen",
+    "Stefanie Hoehl",
+    "Bennett I. Bertenthal",
+    "Drew Abney"
   ],
   "EthicsApprovals": [
     "Ethics approval was granted by the ethics committee of the University of Vienna (00352). (pmc_html:PMC8703057 (Stage 1 RR doi:10.1016/j.dcn.2021.101047 explicitly linking https://osf.io/sr6hf; Stage 2 doi:10.1016/j.dcn.2022.101184 PMC9730144))"
   ],
   "ReferencesAndLinks": [
     "https://osf.io/sr6hf/",
-    "https://doi.org/10.1016/j.dcn.2022.101184,10.1016/j.dcn.2021.101047"
+    "https://doi.org/10.1016/j.dcn.2022.101184",
+    "https://doi.org/10.1016/j.dcn.2021.101047"
   ],
   "SourceDatasets": [
     {
