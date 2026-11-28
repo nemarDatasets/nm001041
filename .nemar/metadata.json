@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Coupling of Prefrontal Brain Activity and Respiratory Sinus Arrhythmia in Infants and Adults",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings used to study the coupling between prefrontal brain activity and respiratory sinus arrhythmia (RSA) in infants and adults. It was converted to BIDS format from the original OSF project (https://osf.io/sr6hf/) for open release. The data support investigation of brain-body interactions, linking cortical hemodynamics with autonomic cardiac regulation across development. Data are in SNIRF format.",
+  "description": "This dataset provides preprocessed functional near-infrared spectroscopy (fNIRS) recordings of prefrontal oxygenated and deoxygenated hemoglobin (HbO/HbR) from infants and their mothers, converted to BIDS-NIRS (SNIRF). It supports investigation of the coupling between prefrontal brain activity and respiratory sinus arrhythmia during distal watching and free play tasks. The data are a NEMAR copy of a public OSF release and contain 200 recordings from 116 participants.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Trinh Nguyen": {
@@ -23,7 +23,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "respiratory sinus arrhythmia"
+      "term": "Respiratory Sinus Arrhythmia"
     },
     {
       "term": "prefrontal cortex"
@@ -32,19 +32,10 @@
       "term": "infants"
     },
     {
-      "term": "adults"
+      "term": "mother-infant interaction"
     },
     {
-      "term": "brain-heart coupling"
-    },
-    {
-      "term": "heart rate variability"
-    },
-    {
-      "term": "autonomic regulation"
-    },
-    {
-      "term": "brain-body interaction"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -88,5 +79,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "228ee8a8aed1f7c2951d557026e1d753eb88f1d0b040bd40de4312df3fd76b5d"
+  "methods_description": "fNIRS was recorded with two NIRSport 8-8 devices (NIRx) at 760 and 850 nm with a sampling rate of 7.81 Hz. Data were pruned, converted to optical density, motion-corrected with a wavelet algorithm, band-pass filtered (0.01-0.5 Hz), and converted to HbO/HbR with the modified Beer-Lambert law using Homer2-derived functions. The release contains 22 channels per participant, with segments of about 90 s.",
+  "source_hash": "01e4802c6d969f4086f9684c80247a3a72427c4d1d28a10bfb935f636599da5c"
 }
