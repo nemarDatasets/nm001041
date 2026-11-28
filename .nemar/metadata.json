@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Coupling of Prefrontal Brain Activity and Respiratory Sinus Arrhythmia in Infants and Adults",
-  "description": "This dataset provides preprocessed functional near-infrared spectroscopy (fNIRS) recordings of prefrontal oxygenated and deoxygenated hemoglobin (HbO/HbR) from infants and their mothers, converted to BIDS-NIRS (SNIRF). It supports investigation of the coupling between prefrontal brain activity and respiratory sinus arrhythmia during distal watching and free play tasks. The data are a NEMAR copy of a public OSF release and contain 200 recordings from 116 participants.",
+  "description": "This dataset contains preprocessed prefrontal functional near-infrared spectroscopy (fNIRS) recordings of oxygenated and deoxygenated hemoglobin (HbO/HbR) from infants and their mothers. The data were collected during distal watching and free play tasks to study coupling between prefrontal brain activity and respiratory sinus arrhythmia. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release, covering 200 recordings from 116 participants. IMPORTANT, subject labels: the last letter of the subject label does not indicate the participant's role. Because of a converter error, labels ending in 'm' (sub-d<dyad>m) contain INFANT data and labels ending in 'i' (sub-d<dyad>i) contain MOTHER data. The labels are retained as released, so file names carry this swapped convention. The `role` column of participants.tsv is correct and is the authoritative source of each participant's role. Users must rely on that column and not on the label suffix. Channels have no optode positions, and units and wavelengths are not stored in the SNIRF files. About 51 of the 53 fNIRS_FP files are byte-identical to files in NEMAR nm001019.",
+  "methods_description": "fNIRS was recorded with two NIRSport 8-8 devices (NIRx) at wavelengths of 760 and 850 nm and a sampling rate of 7.81 Hz, with optode distances of about 2.3 cm for infants and 3 cm for mothers. The depositors processed the data with Homer 2-derived functions. Processing steps were channel pruning, conversion to optical density, wavelet motion correction, visual quality check, 0.01-0.5 Hz Butterworth band-pass filtering, and conversion to HbO/HbR using the modified Beer-Lambert law.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,7 +24,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "Respiratory Sinus Arrhythmia"
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "respiratory sinus arrhythmia"
     },
     {
       "term": "prefrontal cortex"
@@ -79,6 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "fNIRS was recorded with two NIRSport 8-8 devices (NIRx) at 760 and 850 nm with a sampling rate of 7.81 Hz. Data were pruned, converted to optical density, motion-corrected with a wavelet algorithm, band-pass filtered (0.01-0.5 Hz), and converted to HbO/HbR with the modified Beer-Lambert law using Homer2-derived functions. The release contains 22 channels per participant, with segments of about 90 s.",
-  "source_hash": "01e4802c6d969f4086f9684c80247a3a72427c4d1d28a10bfb935f636599da5c"
+  "source_hash": "43c911c10bb58ec7bc179d4d0e67a698d414ece2b96139eb8794773f96c5170f"
 }
