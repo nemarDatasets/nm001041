@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Coupling of Prefrontal Brain Activity and Respiratory Sinus Arrhythmia in Infants and Adults",
-  "description": "A NEMAR BIDS-NIRS (SNIRF) conversion of a public OSF release of preprocessed prefrontal fNIRS recordings (HbO and HbR) from infant-mother dyads. It covers 200 recordings from 116 participants during distal watching and free play tasks, and supports study of the coupling between prefrontal brain activity and respiratory sinus arrhythmia in infants and adults. The data are derivative: depositor-preprocessed haemoglobin time series, with no raw intensities.",
-  "methods_description": "fNIRS was recorded with two NIRx NIRSport 8-8 devices (760 and 850 nm, 7.81 Hz) from infants and mothers. The depositors processed the data with Homer2-based functions: channel pruning, conversion to optical density, wavelet motion correction, visual quality check, 0.01-0.5 Hz band-pass filtering, and conversion to HbO/HbR with the modified Beer-Lambert law. The released files were then converted to SNIRF with no further signal processing.",
+  "description": "A BIDS-NIRS (SNIRF) copy of a public OSF release of preprocessed prefrontal fNIRS data (HbO/HbR) from infant-mother dyads. The recordings, from distal-watching and free-play tasks, were collected to study coupling between prefrontal brain activity and respiratory sinus arrhythmia in infants and adults. It contains 200 recordings from 116 participants of about 90 s each. The data are derivative: depositor-processed haemoglobin time series, not raw intensities.",
+  "methods_description": "Data were acquired with two NIRSport 8-8 devices (NIRx) at 760 and 850 nm, sampled at 7.81 Hz, with 8 sources and 8 detectors per probe set (optode distances about 2.3 cm for infants and 3 cm for mothers). The paper reports 16 measurement channels, but the released files hold 22 channels per participant with no source-detector pairing or optode positions; the S<k>_D<k> labels and the 22/22 optode counts in the sidecars are placeholders indexing channels, not physical optodes. Depositors processed the data with Homer2-derived MATLAB functions: channel pruning, conversion to optical density, wavelet motion correction, visual quality check, band-pass filtering (0.01-0.5 Hz), and conversion to HbO/HbR with the modified Beer-Lambert law.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,6 +24,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "respiratory sinus arrhythmia"
     },
     {
@@ -33,7 +36,7 @@
       "term": "infants"
     },
     {
-      "term": "parent-infant interaction"
+      "term": "mother-infant dyads"
     },
     {
       "term": "hemoglobin"
@@ -76,9 +79,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ed2946319d72b7b9d5333168e99bf2f11e011ec837621a4ca945d29890725343"
+  "source_hash": "02d60324b059a8e559c5d4f0ea94df28bd4475de5adf9c788a39e8143457a695"
 }
