@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Coupling of Prefrontal Brain Activity and Respiratory Sinus Arrhythmia in Infants and Adults",
-  "description": "A BIDS-NIRS (SNIRF) copy of a public OSF release of preprocessed prefrontal fNIRS data (HbO/HbR) from infant-mother dyads. The recordings, from distal-watching and free-play tasks, were collected to study coupling between prefrontal brain activity and respiratory sinus arrhythmia in infants and adults. It contains 200 recordings from 116 participants of about 90 s each. The data are derivative: depositor-processed haemoglobin time series, not raw intensities.",
-  "methods_description": "Data were acquired with two NIRSport 8-8 devices (NIRx) at 760 and 850 nm, sampled at 7.81 Hz, with 8 sources and 8 detectors per probe set (optode distances about 2.3 cm for infants and 3 cm for mothers). The paper reports 16 measurement channels, but the released files hold 22 channels per participant with no source-detector pairing or optode positions; the S<k>_D<k> labels and the 22/22 optode counts in the sidecars are placeholders indexing channels, not physical optodes. Depositors processed the data with Homer2-derived MATLAB functions: channel pruning, conversion to optical density, wavelet motion correction, visual quality check, band-pass filtering (0.01-0.5 Hz), and conversion to HbO/HbR with the modified Beer-Lambert law.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) copy of preprocessed functional near-infrared spectroscopy recordings from infant-mother dyads. It supports study of the coupling between prefrontal cortex activity (HbO/HbR) and respiratory sinus arrhythmia in infants and adults. It contains 200 recordings from 116 participants across two tasks, distal watching and free play, and is released as a derivative of the public OSF release. The release stores haemoglobin concentration time series (22 channels per participant) only. The SNIRF files do not store the wavelengths (a [0, 0] placeholder is used), the concentration units, or the optode positions (NaN); according to the associated paper, the acquisition wavelengths were 760 and 850 nm and the data were converted to uMol.",
+  "methods_description": "fNIRS was acquired with two NIRSport 8-8 devices (NIRx) at 760 and 850 nm and a sampling rate of 7.81 Hz. Depositors processed the data with Homer2-based MATLAB functions: channel pruning, conversion to optical density, wavelet motion correction, visual quality check, 0.01-0.5 Hz Butterworth band-pass filtering, and conversion to HbO/HbR using the modified Beer-Lambert law.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,7 +24,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "respiratory sinus arrhythmia"
@@ -34,6 +34,9 @@
     },
     {
       "term": "infants"
+    },
+    {
+      "term": "parent-infant interaction"
     },
     {
       "term": "mother-infant dyads"
@@ -84,5 +87,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "02d60324b059a8e559c5d4f0ea94df28bd4475de5adf9c788a39e8143457a695"
+  "source_hash": "c93f959dbfba1ee02895d2671f4e49c41e00b0f18e1fe4f739e005e2d3fb2b7c"
 }
